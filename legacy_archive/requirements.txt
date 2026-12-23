@@ -1,0 +1,55 @@
+# Atropine 阿托品 - Python 依赖文件
+
+# ==================== 核心依赖 ====================
+
+# 系统信息获取
+psutil>=5.9.0       # CPU/内存/磁盘监控
+py-cpuinfo>=9.0.0   # CPU 型号解析
+
+# Windows 专用（Windows 平台）
+pywin32>=306        # Windows API 访问
+wmi>=1.5.1          # WMI 查询（GPU/驱动信息）
+
+# Linux 专用（Linux 平台）
+gpustat>=1.1.1      # GPU 状态监控
+
+# GPU 相关
+pynvml>=12.0.0      # NVIDIA 显存监控
+
+# HTTP 客户端（Ollama API）
+requests>=2.31.0    # REST API 调用
+
+# 数据序列化与存储
+PyYAML>=6.0.1       # 配置文件解析
+# sqlite3 是 Python 内置模块，无需单独安装
+
+# Web 界面
+streamlit>=1.31.0   # 快速原型 UI
+plotly>=5.18.0      # 交互式图表
+pandas>=2.1.3       # 数据处理
+tqdm>=4.66.0        # 进度条显示
+
+# 测试框架
+pytest>=7.4.0       # 单元测试
+pytest-cov>=4.1.0   # 代码覆盖率
+
+# 开发工具
+black>=23.12.0      # 代码格式化
+flake8>=6.1.0       # 代码风格检查
+mypy>=1.8.0         # 类型检查
+
+# ==================== 可选依赖 ====================
+
+# 评估框架（后期接入 lm-eval-harness 时使用）
+# lm-evaluation-harness>=0.4.0
+
+# 中文支持
+# zhon>=1.3         # 中文标点符号处理
+
+# ==================== Windows 特定安装说明 ====================
+# Windows 用户可能需要额外安装：
+# 1. Microsoft C++ Build Tools（用于编译部分依赖）
+# 2. Visual Studio C++ Redistributable
+
+# 批量安装命令（PowerShell）：
+# pip install -r requirements.txt

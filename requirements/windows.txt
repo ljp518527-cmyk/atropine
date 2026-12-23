@@ -1,0 +1,4 @@
+-r base.txt
+nvidia-ml-py==12.570.86
+pywin32==308; sys_platform == "win32"
+wmi==1.5.1; sys_platform == "win32"

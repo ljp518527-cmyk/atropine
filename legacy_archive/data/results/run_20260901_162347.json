@@ -1,0 +1,40 @@
+{
+  "run_id": "run_20260901_162347",
+  "timestamp": "2026-09-01T16:23:47.729208",
+  "hardware": {
+    "cpu": "",
+    "gpu": "N/A",
+    "total_memory_mb": 0
+  },
+  "model": {
+    "name": "llama3.1:8b",
+    "source": "ollama"
+  },
+  "testset": {
+    "name": "Unknown",
+    "total_questions": 5,
+    "completed": 0
+  },
+  "performance": {
+    "avg_tokens_per_second": 0.0,
+    "avg_ttft_ms": 0.0,
+    "peak_gpu_memory_mb": 0,
+    "peak_cpu_percent": 8.6,
+    "peak_ram_mb": 16218
+  },
+  "accuracy": {
+    "avg_score": 0.0,
+    "normalized_score": 0.0,
+    "items_evaluated": []
+  },
+  "errors": {
+    "count": 5,
+    "details": [
+      "Q1: 'ResourceMonitor' object has no attribute 'record_gpu_memory'",
+      "Q2: 'ResourceMonitor' object has no attribute 'record_gpu_memory'",
+      "Q3: 'ResourceMonitor' object has no attribute 'record_gpu_memory'",
+      "Q4: 'ResourceMonitor' object has no attribute 'record_gpu_memory'",
+      "Q5: 'ResourceMonitor' object has no attribute 'record_gpu_memory'"
+    ]
+  }
+}

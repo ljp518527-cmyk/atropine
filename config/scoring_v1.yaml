@@ -1,0 +1,68 @@
+# Atropine 1.0 版本化评分标准 (Spec 第七章)
+# 注：此权重为 Atropine 1.0 初始产品配置权重，非行业公认唯一标准，支持用户创建新版本配置。
+profile_id: "atropine_scoring_v1.0"
+version: "1.0.0"
+name: "Atropine Standard Profile v1.0"
+
+mqs:
+  domains:
+    knowledge:
+      weight: 0.20
+      benchmarks:
+        mmlu_pro: 1.0
+    reasoning:
+      weight: 0.20
+      benchmarks:
+        math_500: 0.60
+        gpqa_diamond: 0.40
+    instruction:
+      weight: 0.20
+      benchmarks:
+        ifeval: 1.0
+    coding:
+      weight: 0.20
+      benchmarks:
+        livecodebench: 1.0
+    chinese:
+      weight: 0.20
+      benchmarks:
+        cmmlu: 1.0
+
+lps:
+  dimensions:
+    ttft_latency: 0.25        # 首字延迟 (25%, 越低越好)
+    generation_speed: 0.35    # 生成效率 TPS (35%, 越高越好)
+    resource_efficiency: 0.20 # 内存/能耗资源效率 (20%)
+    thermal_stability: 0.20   # 热稳定性与持续不降频表现 (20%)
+
+  normalization_refs:
+    # 固定归一化锚点（保证跨时间可复算）
+    ttft_excellent_ms: 150.0
+    ttft_acceptable_ms: 1200.0
+    ttft_poor_ms: 5000.0
+    tps_target_excellent: 80.0
+    tps_target_baseline: 25.0
+    tps_min_usable: 5.0
+    memory_headroom_safe_ratio: 0.65
+    memory_headroom_tight_ratio: 0.88
+    tps_degradation_excellent_pct: 2.0
+    tps_degradation_poor_pct: 25.0
+
+scenarios:
+  quality:
+    label: "质量优先"
+    alpha_mqs: 0.85
+    beta_lps: 0.15
+  balanced:
+    label: "均衡使用"
+    alpha_mqs: 0.65
+    beta_lps: 0.35
+  speed:
+    label: "速度优先"
+    alpha_mqs: 0.40
+    beta_lps: 0.60
+  low_resource:
+    label: "低资源模式"
+    alpha_mqs: 0.40
+    beta_lps: 0.60
+    enforce_memory_penalty: true

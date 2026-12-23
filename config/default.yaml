@@ -1,0 +1,26 @@
+# Atropine 1.0 默认系统配置
+server:
+  host: "127.0.0.1"
+  port: 5178
+
+ollama:
+  host: "http://127.0.0.1:11434"
+  timeout_seconds: 300
+
+hardware_monitor:
+  enabled: true
+  sample_interval_ms: 1000
+  battery_interval_ms: 5000
+  ring_buffer_seconds: 3600
+  db_batch_flush_seconds: 5.0
+  raw_retention_hours: 24
+
+benchmark:
+  max_concurrent_tasks: 1
+  sandbox_timeout_seconds: 15
+
+scoring:
+  active_profile_id: "atropine_scoring_v1.0"
+
+demo:
+  enabled_by_default: false

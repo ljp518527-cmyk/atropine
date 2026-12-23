@@ -1,0 +1,105 @@
+{
+  "run_id": "run_20260901_203101",
+  "timestamp": "2026-09-01T20:31:01.461436",
+  "hardware": {
+    "cpu": "",
+    "gpu": "N/A",
+    "total_memory_mb": 0
+  },
+  "model": {
+    "name": "llama3.1:8b",
+    "source": "ollama"
+  },
+  "testset": {
+    "name": "IFEval",
+    "total_questions": 5,
+    "completed": 5
+  },
+  "performance": {
+    "avg_tokens_per_second": 27.682,
+    "avg_ttft_ms": 2952.278,
+    "peak_gpu_memory_mb": 7456,
+    "peak_cpu_percent": 9.4,
+    "peak_ram_mb": 19950
+  },
+  "accuracy": {
+    "avg_score": 0.5,
+    "normalized_score": 50.0,
+    "items_evaluated": [
+      {
+        "success": true,
+        "question_id": "ifeval_sample_1",
+        "question": "Write a paragraph about artificial intelligence. I...",
+        "response": "Artificial intelligence has made tremendous progress in recent years, with advancements in machine l...",
+        "score": 0.0,
+        "normalized_score": 0.0,
+        "is_correct": false,
+        "explanation": "指令遵循得分：0.00",
+        "tokens_generated": 94,
+        "tokens_per_second": 11.22,
+        "ttft_ms": 6231.41,
+        "elapsed_seconds": 8.377
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_2",
+        "question": "Explain the concept of neural networks. Your respo...",
+        "response": "A neural network is a computer system inspired by the structure and function of the human brain. It'...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "指令遵循得分：1.00",
+        "tokens_generated": 221,
+        "tokens_per_second": 32.01,
+        "ttft_ms": 2081.39,
+        "elapsed_seconds": 6.903
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_3",
+        "question": "List three benefits of exercise. Format your respo...",
+        "response": "Here are three benefits of exercise:\n\n1. **Weight Management**: Regular exercise helps burn calories...",
+        "score": 0.0,
+        "normalized_score": 0.0,
+        "is_correct": false,
+        "explanation": "指令遵循得分：0.00",
+        "tokens_generated": 126,
+        "tokens_per_second": 25.34,
+        "ttft_ms": 2147.65,
+        "elapsed_seconds": 4.973
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_4",
+        "question": "Summarize climate change. Include at least one sta...",
+        "response": "Climate change is a global phenomenon characterized by the rising average temperature of the Earth's...",
+        "score": 0.5,
+        "normalized_score": 50.0,
+        "is_correct": false,
+        "explanation": "部分匹配",
+        "tokens_generated": 595,
+        "tokens_per_second": 40.09,
+        "ttft_ms": 2114.75,
+        "elapsed_seconds": 14.84
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_5",
+        "question": "Write a poem about technology. Use at least two di...",
+        "response": "In silicon halls, where codes entwine,\nA world of wonder, a digital shrine.\nThe screens glow bright,...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "指令遵循得分：1.00",
+        "tokens_generated": 210,
+        "tokens_per_second": 29.75,
+        "ttft_ms": 2186.19,
+        "elapsed_seconds": 7.059
+      }
+    ]
+  },
+  "errors": {
+    "count": 0,
+    "details": []
+  }
+}

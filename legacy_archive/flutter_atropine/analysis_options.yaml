@@ -1,0 +1,17 @@
+# Atropine - 阿托品 分析选项
+# Flutter 静态分析配置，使用官方 flutter_lints 规则集
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # 允许在 debug 打印中使用 print/debugPrint 风格信息
+    avoid_print: false
+
+analyzer:
+  errors:
+    # 未使用导入等警告不阻断构建（仅提示）
+    unused_import: warning
+    deprecated_member_use: warning
+  exclude:
+    - build/**
+    - web/**

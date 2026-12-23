@@ -1,0 +1,19 @@
+# Atropine Backend 依赖
+
+Flask RESTful 服务器为 Flutter Web 客户端提供 API
+
+核心依赖:
+- flask>=2.3.0          # Web 框架
+- flask-cors>=4.0.0     # 跨域支持
+
+可选依赖 (推荐安装):
+- psutil                # 硬件监控
+- pywin32>=306          # Windows API (Windows 平台)
+- wmi>=1.5.1            # WMI 查询 (Windows 平台)
+- pynvml>=12.0.0        # NVIDIA GPU 监控
+
+安装命令:
+pip install flask flask-cors
+
+可选:
+pip install psutil pywin32 wmi pynvml --break-system-packages

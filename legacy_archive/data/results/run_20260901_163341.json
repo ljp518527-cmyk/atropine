@@ -1,0 +1,63 @@
+{
+  "run_id": "run_20260901_163341",
+  "timestamp": "2026-09-01T16:33:41.370148",
+  "hardware": {
+    "cpu": "",
+    "gpu": "N/A",
+    "total_memory_mb": 0
+  },
+  "model": {
+    "name": "llama3.1:8b",
+    "source": "ollama"
+  },
+  "testset": {
+    "name": "MMLU-Pro STEM",
+    "total_questions": 2,
+    "completed": 2
+  },
+  "performance": {
+    "avg_tokens_per_second": 17.695,
+    "avg_ttft_ms": 2292.0550000000003,
+    "peak_gpu_memory_mb": 7407,
+    "peak_cpu_percent": 10.7,
+    "peak_ram_mb": 17168
+  },
+  "accuracy": {
+    "avg_score": 1.0,
+    "normalized_score": 100.0,
+    "items_evaluated": [
+      {
+        "success": true,
+        "question_id": "mmlu_stem_1",
+        "question": "What is the value of π (pi) rounded to two decimal...",
+        "response": "The value of π (pi) rounded to two decimal places is 3.14....",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "数值匹配",
+        "tokens_generated": 19,
+        "tokens_per_second": 6.69,
+        "ttft_ms": 2469.54,
+        "elapsed_seconds": 2.84
+      },
+      {
+        "success": true,
+        "question_id": "mmlu_stem_2",
+        "question": "In physics, what does F = ma represent?...",
+        "response": "F = ma is one of the most fundamental equations in physics, and it represents the relationship betwe...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "数值匹配",
+        "tokens_generated": 150,
+        "tokens_per_second": 28.7,
+        "ttft_ms": 2114.57,
+        "elapsed_seconds": 5.226
+      }
+    ]
+  },
+  "errors": {
+    "count": 0,
+    "details": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "run_id": "run_20261222_082148",
+  "timestamp": "2026-12-22T08:21:48.091718",
+  "hardware": {
+    "cpu": "",
+    "gpu": "N/A",
+    "total_memory_mb": 0
+  },
+  "model": {
+    "name": "nemotron-3.5-bolt:e4b",
+    "source": "ollama"
+  },
+  "testset": {
+    "name": "IFEval",
+    "total_questions": 5,
+    "completed": 5
+  },
+  "performance": {
+    "avg_tokens_per_second": 43.064,
+    "avg_ttft_ms": 4326.238,
+    "peak_gpu_memory_mb": 0,
+    "peak_cpu_percent": 61.8,
+    "peak_ram_mb": 13701
+  },
+  "accuracy": {
+    "avg_score": 0.6,
+    "normalized_score": 60.0,
+    "items_evaluated": [
+      {
+        "success": true,
+        "question_id": "ifeval_sample_1",
+        "question": "Write a paragraph about artificial intelligence. I...",
+        "response": "Artificial intelligence is rapidly transforming industries from healthcare to finance, automating co...",
+        "score": 0.0,
+        "normalized_score": 0.0,
+        "is_correct": false,
+        "explanation": "指令遵循得分：0.00",
+        "tokens_generated": 152,
+        "tokens_per_second": 14.02,
+        "ttft_ms": 9209.33,
+        "elapsed_seconds": 10.84
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_2",
+        "question": "Explain the concept of neural networks. Your respo...",
+        "response": "Neural networks are computational models, inspired by the structure and function of the human brain,...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "数值匹配",
+        "tokens_generated": 291,
+        "tokens_per_second": 47.09,
+        "ttft_ms": 2731.27,
+        "elapsed_seconds": 6.179
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_3",
+        "question": "List three benefits of exercise. Format your respo...",
+        "response": "1. Improved cardiovascular health (stronger heart and lower blood pressure)\n2. Reduced stress and im...",
+        "score": 0.0,
+        "normalized_score": 0.0,
+        "is_correct": false,
+        "explanation": "指令遵循得分：0.00",
+        "tokens_generated": 152,
+        "tokens_per_second": 56.0,
+        "ttft_ms": 2140.73,
+        "elapsed_seconds": 2.714
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_4",
+        "question": "Summarize climate change. Include at least one sta...",
+        "response": "Climate change refers to long-term shifts in temperatures and weather patterns, primarily driven by ...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "数值匹配",
+        "tokens_generated": 369,
+        "tokens_per_second": 53.92,
+        "ttft_ms": 1868.85,
+        "elapsed_seconds": 6.843
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_5",
+        "question": "Write a poem about technology. Use at least two di...",
+        "response": "A humming wire, a silent, swift command,\nA nervous system held within a hand.\nWe built the web, a bo...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "指令遵循得分：1.00",
+        "tokens_generated": 456,
+        "tokens_per_second": 44.29,
+        "ttft_ms": 5681.01,
+        "elapsed_seconds": 10.295
+      }
+    ]
+  },
+  "errors": {
+    "count": 0,
+    "details": []
+  }
+}

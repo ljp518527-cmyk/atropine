@@ -1,0 +1,105 @@
+{
+  "run_id": "run_20260901_195608",
+  "timestamp": "2026-09-01T19:56:08.864977",
+  "hardware": {
+    "cpu": "",
+    "gpu": "N/A",
+    "total_memory_mb": 0
+  },
+  "model": {
+    "name": "llama3.1:8b",
+    "source": "ollama"
+  },
+  "testset": {
+    "name": "IFEval",
+    "total_questions": 5,
+    "completed": 5
+  },
+  "performance": {
+    "avg_tokens_per_second": 27.875999999999998,
+    "avg_ttft_ms": 2982.1059999999998,
+    "peak_gpu_memory_mb": 7349,
+    "peak_cpu_percent": 24.2,
+    "peak_ram_mb": 20031
+  },
+  "accuracy": {
+    "avg_score": 0.6,
+    "normalized_score": 60.0,
+    "items_evaluated": [
+      {
+        "success": true,
+        "question_id": "ifeval_sample_1",
+        "question": "Write a paragraph about artificial intelligence. I...",
+        "response": "Artificial intelligence has become an increasingly prominent force in modern technology, with applic...",
+        "score": 0.0,
+        "normalized_score": 0.0,
+        "is_correct": false,
+        "explanation": "指令遵循得分：0.00",
+        "tokens_generated": 79,
+        "tokens_per_second": 9.82,
+        "ttft_ms": 6358.96,
+        "elapsed_seconds": 8.045
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_2",
+        "question": "Explain the concept of neural networks. Your respo...",
+        "response": "A neural network is a complex system of interconnected nodes or \"neurons\" that work together to proc...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "数值匹配",
+        "tokens_generated": 284,
+        "tokens_per_second": 34.48,
+        "ttft_ms": 2108.83,
+        "elapsed_seconds": 8.237
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_3",
+        "question": "List three benefits of exercise. Format your respo...",
+        "response": "Here are three benefits of exercise:\n\n1. **Weight Management**: Regular exercise helps to burn calor...",
+        "score": 0.0,
+        "normalized_score": 0.0,
+        "is_correct": false,
+        "explanation": "指令遵循得分：0.00",
+        "tokens_generated": 111,
+        "tokens_per_second": 24.41,
+        "ttft_ms": 2191.29,
+        "elapsed_seconds": 4.548
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_4",
+        "question": "Summarize climate change. Include at least one sta...",
+        "response": "Here's a summary of climate change, including a statistic from 2020 or later:\n\n**What is Climate Cha...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "数值匹配",
+        "tokens_generated": 505,
+        "tokens_per_second": 39.25,
+        "ttft_ms": 2124.7,
+        "elapsed_seconds": 12.867
+      },
+      {
+        "success": true,
+        "question_id": "ifeval_sample_5",
+        "question": "Write a poem about technology. Use at least two di...",
+        "response": "In silicon halls, where circuits sleep,\nA world of wonder, darkness keep.\nThe blue glow of the scree...",
+        "score": 1.0,
+        "normalized_score": 100.0,
+        "is_correct": true,
+        "explanation": "指令遵循得分：1.00",
+        "tokens_generated": 214,
+        "tokens_per_second": 31.42,
+        "ttft_ms": 2126.75,
+        "elapsed_seconds": 6.812
+      }
+    ]
+  },
+  "errors": {
+    "count": 0,
+    "details": []
+  }
+}

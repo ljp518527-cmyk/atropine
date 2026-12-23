@@ -75,6 +75,19 @@ Proj/
 
 ---
 
+## 历史归档（`legacy_archive/`）
+
+`legacy_archive/` 封存的是 **Atropine v0.4.0 及更早原型**的完整代码与文档，仅供追溯与审计对照，**不是当前实现，也不随主流程维护**。
+
+- **旧技术栈**：Flutter Web 前端（`flutter_atropine/`）+ Flask 单文件后端（`backend.py`）+ Streamlit 原型（`ui/`）+ Tkinter 桌面端（`atropine_app.py` / `main_gui.py`），当时有 4 套割裂 UI 并存。
+- **已废弃的设计**：云端 DeepSeek API 强依赖、5 题硬编码伪内置题库、参数量 `/1000` 显存估算缺陷、`0.0.0.0` 对外监听。
+- **仍有参考价值的部分**：Windows WOW64 `Sysnative` 通道与 `pynvml` 双通道 GPU 采集方案、前后端 `{success, data}` 嵌套契约、`gpu_diag.bat` 诊断脚本——这些思路已在新版 `backend/hardware/` 中以更严谨的方式重写。
+- **当前实现入口**：`backend/`（Python + Flask）+ `frontend/`（Vue 3 + TypeScript + Vite），请以本文档上方的「快速启动」与「目录结构」为准。
+
+原 v0.4.0 的完整旧版 README（含逐条排障记录，约 500 行）已合并为本节摘要，全文可在本地用 `git log -- legacy_archive/README.md` 取回。
+
+---
+
 ## 文档导航
 
 - [用户手册与演示指南](docs/USER_MANUAL.md)
